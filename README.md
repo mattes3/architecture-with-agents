@@ -7,3 +7,7 @@ The tools support a documentary video series by [Matthias Bohlen](https://mbohle
 ## Status
 
 Just started. There are no skills or tools here yet.
+
+## Licence
+
+[MIT](LICENSE)
