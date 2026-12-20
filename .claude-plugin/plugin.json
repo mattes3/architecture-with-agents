@@ -1,0 +1,13 @@
+{
+  "name": "architecture-with-agents",
+  "version": "0.1.0",
+  "description": "Skills for doing software architecture with coding agents, such as finding a codebase's top quality goals with the LASR Top-5 Challenger.",
+  "author": {
+    "name": "Matthias Bohlen",
+    "url": "https://mbohlen.de"
+  },
+  "homepage": "https://github.com/mattes3/architecture-with-agents",
+  "repository": "https://github.com/mattes3/architecture-with-agents",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "keywords": ["architecture", "quality-goals", "lasr", "skills"]
+}

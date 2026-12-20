@@ -1,0 +1,17 @@
+{
+  "name": "mbohlen",
+  "owner": {
+    "name": "Matthias Bohlen",
+    "url": "https://mbohlen.de"
+  },
+  "description": "Skills for doing software architecture with coding agents.",
+  "plugins": [
+    {
+      "name": "architecture-with-agents",
+      "source": "./",
+      "description": "Skills for doing software architecture with coding agents, such as finding a codebase's top quality goals with the LASR Top-5 Challenger.",
+      "category": "development",
+      "keywords": ["architecture", "quality-goals", "lasr", "skills"]
+    }
+  ]
+}
