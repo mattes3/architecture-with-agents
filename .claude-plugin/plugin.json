@@ -1,6 +1,6 @@
 {
   "name": "architecture-with-agents",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Skills for doing software architecture with coding agents, such as finding a codebase's top quality goals with the LASR Top-5 Challenger.",
   "author": {
     "name": "Matthias Bohlen",
