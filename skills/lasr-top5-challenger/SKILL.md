@@ -16,28 +16,28 @@ This skill runs Step 2 of LASR (Lightweight Approach for Software Reviews, by St
 
 Short descriptions are paraphrased from the LASR quality model. Each card has three sub-characteristics. The "Code signals" column says what to look for in the repo. It is not part of the official cards.
 
-| # | Card | Perspective | Paraphrase | Sub-characteristics | Code signals |
-|---|---|---|---|---|---|
-| 1 | Auditability | Organizational | Can the system be checked from legal, financial or security angles? | Traceability, Verifiability, Attributability | audit logs, event sourcing, who-did-what fields, retention rules |
-| 2 | Compatibility | Implementation | Does it follow standards and exchange data or share environments easily? | Co-Existence, Interoperability, Versioning Capability | public APIs, OpenAPI/proto files, API versioning, data formats |
-| 3 | Cost Efficiency | Organizational | Does it run economically, with costs you can predict? | Austerity, Ability to Estimate, Cost Transparency | cloud IaC, instance sizes, managed services, cost tags |
-| 4 | Functional Suitability | Usage | Are the results correct, and do the functions fit the task? | Appropriateness, Correctness, Completeness | domain logic, acceptance tests, validation, calculations |
-| 5 | Maintainability | Implementation | Is it easy to understand, change, test and reuse? | Analysability, Modifiability, Extensibility | module structure, test coverage, coupling, lint config, docs |
-| 6 | Operability | Implementation | Is it easy to run, support and fix in production? | Observability, Updatability, Response Efficiency | logging, metrics, tracing, health checks, deploy pipeline, runbooks |
-| 7 | Performance Efficiency | Usage | Does it meet time and throughput targets with sensible resource use? | Time Behaviour, Resource Utilization, Capacity | caching, async/queues, DB indexes, load tests, benchmarks |
-| 8 | Portability | Implementation | Can it move across hardware, software and contexts? | Adaptability, Installability, Replaceability | containers, multi-platform builds, config by env, vendor lock-in |
-| 9 | Reliability | Usage | Is it available, fault tolerant and able to recover? | Availability, Recoverability, Fault Tolerance | retries, timeouts, circuit breakers, backups, replicas |
-| 10 | Safety | Organizational | Does it protect people, property and the environment from harm? | Operational Safety, Verifiability, Regulatory Compliance | hardware control, medical or vehicle domains, safety standards |
-| 11 | Scalability | Implementation | Can it handle growing or shrinking load? | Flexibility of Deployment, Elasticity, Growth Efficiency | stateless services, autoscaling, sharding, partitioning |
-| 12 | Security | Usage + Organizational | Is it protected against attacks and unauthorized access? | Confidentiality, Authenticity, Integrity of Data or State | authn/authz, secrets handling, crypto, input validation, dependency scanning |
-| 13 | Sustainability | Organizational | Is it built and run in an environmentally friendly, resource-saving way? | Energy Efficiency, Low Emissions, Longevity | idle resources, batch scheduling, long-lived tech choices |
-| 14 | Usability | Usage | Is it intuitive, learnable and accessible to different users? | Operability, Learnability, Inclusivity | UI code, a11y attributes, i18n, CLI help, error messages |
+| #   | Card                   | Perspective            | Paraphrase                                                               | Sub-characteristics                                       | Code signals                                                                 |
+| --- | ---------------------- | ---------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| 1   | Auditability           | Organizational         | Can the system be checked from legal, financial or security angles?      | Traceability, Verifiability, Attributability              | audit logs, event sourcing, who-did-what fields, retention rules             |
+| 2   | Compatibility          | Implementation         | Does it follow standards and exchange data or share environments easily? | Co-Existence, Interoperability, Versioning Capability     | public APIs, OpenAPI/proto files, API versioning, data formats               |
+| 3   | Cost Efficiency        | Organizational         | Does it run economically, with costs you can predict?                    | Austerity, Ability to Estimate, Cost Transparency         | cloud IaC, instance sizes, managed services, cost tags                       |
+| 4   | Functional Suitability | Usage                  | Are the results correct, and do the functions fit the task?              | Appropriateness, Correctness, Completeness                | domain logic, acceptance tests, validation, calculations                     |
+| 5   | Maintainability        | Implementation         | Is it easy to understand, change, test and reuse?                        | Analysability, Modifiability, Extensibility               | module structure, test coverage, coupling, lint config, docs                 |
+| 6   | Operability            | Implementation         | Is it easy to run, support and fix in production?                        | Observability, Updatability, Response Efficiency          | logging, metrics, tracing, health checks, deploy pipeline, runbooks          |
+| 7   | Performance Efficiency | Usage                  | Does it meet time and throughput targets with sensible resource use?     | Time Behaviour, Resource Utilization, Capacity            | caching, async/queues, DB indexes, load tests, benchmarks                    |
+| 8   | Portability            | Implementation         | Can it move across hardware, software and contexts?                      | Adaptability, Installability, Replaceability              | containers, multi-platform builds, config by env, vendor lock-in             |
+| 9   | Reliability            | Usage                  | Is it available, fault tolerant and able to recover?                     | Availability, Recoverability, Fault Tolerance             | retries, timeouts, circuit breakers, backups, replicas                       |
+| 10  | Safety                 | Organizational         | Does it protect people, property and the environment from harm?          | Operational Safety, Verifiability, Regulatory Compliance  | hardware control, medical or vehicle domains, safety standards               |
+| 11  | Scalability            | Implementation         | Can it handle growing or shrinking load?                                 | Flexibility of Deployment, Elasticity, Growth Efficiency  | stateless services, autoscaling, sharding, partitioning                      |
+| 12  | Security               | Usage + Organizational | Is it protected against attacks and unauthorized access?                 | Confidentiality, Authenticity, Integrity of Data or State | authn/authz, secrets handling, crypto, input validation, dependency scanning |
+| 13  | Sustainability         | Organizational         | Is it built and run in an environmentally friendly, resource-saving way? | Energy Efficiency, Low Emissions, Longevity               | idle resources, batch scheduling, long-lived tech choices                    |
+| 14  | Usability              | Usage                  | Is it intuitive, learnable and accessible to different users?            | Operability, Learnability, Inclusivity                    | UI code, a11y attributes, i18n, CLI help, error messages                     |
 
 The official cards (PDF and PNG) are free from https://www.lasr-reviews.org/community/. Point the user there if they want the full card texts.
 
 ## Phase 0: Scout the codebase (about 5 minutes, silent)
 
-**Empty or nearly empty repo (greenfield mode).** If there is no real code yet (only a README stub, a license or nothing), don't scout. Instead, ask the user in one message for:
+**Empty or nearly empty repo (greenfield mode).** If there is no real code yet (only a README stub, a license or nothing), don't scout. Instead, ask the user for these things, one question at a time:
 
 - The app idea in a few sentences: who uses it and for what
 - Expected users and load, roughly (10 people, 10,000, millions?)
@@ -116,13 +116,13 @@ The game ends when the player declines to nominate another challenger, or when n
 
 For each remaining goal, the player sets a target from 0 to 100: how high are the expectations? It is an estimate, not a measurement, set relative to the other goals and to similar systems. Offer this scale:
 
-| Value | Meaning |
-|---|---|
-| 100 | The maximum feasible: even good comparable systems on the market do worse |
-| 75 | High: needs new methods or technology in this team's context |
-| 50 | Usual: real challenges, but the team has done similar work |
-| 25 | Low: the team already exceeds this as a matter of course |
-| 0 | No expectations |
+| Value | Meaning                                                                   |
+| ----- | ------------------------------------------------------------------------- |
+| 100   | The maximum feasible: even good comparable systems on the market do worse |
+| 75    | High: needs new methods or technology in this team's context              |
+| 50    | Usual: real challenges, but the team has done similar work                |
+| 25    | Low: the team already exceeds this as a matter of course                  |
+| 0     | No expectations                                                           |
 
 You may propose a value with one line of reasoning. The player sets it.
 
